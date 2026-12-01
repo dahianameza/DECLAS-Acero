@@ -1,4 +1,4 @@
-"""Evaluación cuantitativa (indicadores D1, D3 y parte de C2).
+"""Evaluación cuantitativa.
 
 Mide tres niveles:
   1. Tiles (val de Ultralytics): mAP@0.5 y mAP@0.5:0.95 de cajas y de máscaras.
