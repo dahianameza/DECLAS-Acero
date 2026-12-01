@@ -32,7 +32,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 from config import CLASS_NAMES, NUM_CLASSES, RAW_DIR, RUNS_DIR, SEED, SPLIT_CSV  # noqa: E402
-from unet_common import SteelDataset, build_model, total_loss  # noqa: E402
+from unet import SteelDataset, build_model, total_loss  # noqa: E402
 from utils import group_annotations, load_annotations, set_seed  # noqa: E402
 
 
