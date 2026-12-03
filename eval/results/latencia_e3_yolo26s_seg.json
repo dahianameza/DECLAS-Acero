@@ -1,0 +1,40 @@
+{
+  "modelo": "e3_yolo26s_seg",
+  "imagenes": 100,
+  "entrada": "1600x256",
+  "procesador": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "sistema": "Windows-10-10.0.26200-SP0",
+  "ultralytics": "8.4.52",
+  "resultados": [
+    {
+      "formato": "pytorch",
+      "ruta": "runs\\segment\\e3_yolo26s_seg\\weights\\best.pt",
+      "tamano_MB": 23.3,
+      "ms_media": 303.5,
+      "ms_p95": 357.1,
+      "fps": 3.3,
+      "aceleracion": 1.0,
+      "cumple_10fps": false
+    },
+    {
+      "formato": "onnx",
+      "ruta": "runs\\segment\\e3_yolo26s_seg\\weights\\best.onnx",
+      "tamano_MB": 41.8,
+      "ms_media": 217.5,
+      "ms_p95": 280.0,
+      "fps": 4.6,
+      "aceleracion": 1.4,
+      "cumple_10fps": false
+    },
+    {
+      "formato": "openvino",
+      "ruta": "runs\\segment\\e3_yolo26s_seg\\weights\\best_openvino_model",
+      "tamano_MB": 42.0,
+      "ms_media": 221.1,
+      "ms_p95": 286.3,
+      "fps": 4.5,
+      "aceleracion": 1.37,
+      "cumple_10fps": false
+    }
+  ]
+}
