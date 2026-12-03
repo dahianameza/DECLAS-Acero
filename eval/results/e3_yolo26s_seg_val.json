@@ -1,0 +1,143 @@
+{
+  "experimento": "e3_yolo26s_seg",
+  "split": "val",
+  "pesos": "runs/segment/e3_yolo26s_seg/weights/best.pt",
+  "dispositivo": "cpu",
+  "tiles": {
+    "box_mAP50": 0.6207727499483715,
+    "box_mAP50_95": 0.31563445074589785,
+    "mask_mAP50": 0.575678097596324,
+    "mask_mAP50_95": 0.2661124327554063,
+    "por_clase": {
+      "defecto_1": {
+        "box_AP50": 0.5231984569995602,
+        "box_AP50_95": 0.20477525057697407,
+        "mask_AP50": 0.48279556637722454,
+        "mask_AP50_95": 0.17395362205013787
+      },
+      "defecto_2": {
+        "box_AP50": 0.7524456430515198,
+        "box_AP50_95": 0.38449276485524025,
+        "mask_AP50": 0.6840397777291798,
+        "mask_AP50_95": 0.33185963159679116
+      },
+      "defecto_3": {
+        "box_AP50": 0.6519645231794586,
+        "box_AP50_95": 0.3568805575933564,
+        "mask_AP50": 0.6394121799891981,
+        "mask_AP50_95": 0.3169549373241868
+      },
+      "defecto_4": {
+        "box_AP50": 0.5554823765629473,
+        "box_AP50_95": 0.31638922995802043,
+        "mask_AP50": 0.4964648662896939,
+        "mask_AP50_95": 0.24168154005050924
+      }
+    }
+  },
+  "latencia_ms_por_imagen": 326.6,
+  "fps": 3.1,
+  "umbrales": {
+    "defecto_1": 0.2,
+    "defecto_2": 0.25,
+    "defecto_3": 0.25,
+    "defecto_4": 0.1
+  },
+  "clasificacion": {
+    "f1_macro": 0.9116763408404923,
+    "reporte": {
+      "defecto_1": {
+        "precision": 0.9473684210526315,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9,
+        "support": 126.0
+      },
+      "defecto_2": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.88,
+        "support": 26.0
+      },
+      "defecto_3": {
+        "precision": 0.9073825503355705,
+        "recall": 0.9454545454545454,
+        "f1-score": 0.9260273972602739,
+        "support": 715.0
+      },
+      "defecto_4": {
+        "precision": 0.9098360655737705,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.940677966101695,
+        "support": 114.0
+      },
+      "micro avg": {
+        "precision": 0.9124378109452737,
+        "recall": 0.9347604485219164,
+        "f1-score": 0.9234642497482377,
+        "support": 981.0
+      },
+      "macro avg": {
+        "precision": 0.9203134259071597,
+        "recall": 0.9056088648193912,
+        "f1-score": 0.9116763408404923,
+        "support": 981.0
+      },
+      "weighted avg": {
+        "precision": 0.9130495304294676,
+        "recall": 0.9347604485219164,
+        "f1-score": 0.9231670511485107,
+        "support": 981.0
+      },
+      "samples avg": {
+        "precision": 0.4818941504178273,
+        "recall": 0.48662952646239555,
+        "f1-score": 0.4820798514391829,
+        "support": 981.0
+      }
+    },
+    "acc_binaria_defecto": 0.954874651810585
+  },
+  "segmentacion": {
+    "dice_kaggle": 0.9433094051755663,
+    "por_clase": {
+      "defecto_1": {
+        "dice_kaggle": 0.9674112276667525,
+        "dice_en_positivas": 0.5833583623954012,
+        "iou_global": 0.43977997843070465,
+        "imagenes_positivas": 126
+      },
+      "defecto_2": {
+        "dice_kaggle": 0.994079472128434,
+        "dice_en_positivas": 0.6681789411745768,
+        "iou_global": 0.532598333515264,
+        "imagenes_positivas": 26
+      },
+      "defecto_3": {
+        "dice_kaggle": 0.8347416122159319,
+        "dice_en_positivas": 0.6816240474511855,
+        "iou_global": 0.47756101406591595,
+        "imagenes_positivas": 715
+      },
+      "defecto_4": {
+        "dice_kaggle": 0.9770053086911469,
+        "dice_en_positivas": 0.7344256938649876,
+        "iou_global": 0.5637725119905576,
+        "imagenes_positivas": 114
+      }
+    }
+  },
+  "errores_por_tipo": {
+    "falso_negativo|defecto_1": 18,
+    "falso_negativo|defecto_2": 4,
+    "falso_negativo|defecto_3": 39,
+    "falso_negativo|defecto_4": 3,
+    "falso_positivo|defecto_1": 6,
+    "falso_positivo|defecto_2": 2,
+    "falso_positivo|defecto_3": 69,
+    "falso_positivo|defecto_4": 11,
+    "mala_localizacion|defecto_1": 5,
+    "mala_localizacion|defecto_2": 1,
+    "mala_localizacion|defecto_3": 31,
+    "mala_localizacion|defecto_4": 4
+  }
+}
