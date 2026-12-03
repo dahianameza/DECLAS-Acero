@@ -1,0 +1,111 @@
+{
+  "experimento": "final_e1_openvino",
+  "split": "val",
+  "pesos": "runs/segment/e1_yolo26n_seg/weights/best_openvino_model",
+  "dispositivo": "cpu",
+  "latencia_ms_por_imagen": 112.8,
+  "fps": 8.9,
+  "umbrales": {
+    "defecto_1": 0.15,
+    "defecto_2": 0.15,
+    "defecto_3": 0.25,
+    "defecto_4": 0.2
+  },
+  "clasificacion": {
+    "f1_macro": 0.9108034413712763,
+    "reporte": {
+      "defecto_1": {
+        "precision": 0.9734513274336283,
+        "recall": 0.873015873015873,
+        "f1-score": 0.9205020920502092,
+        "support": 126.0
+      },
+      "defecto_2": {
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.8461538461538461,
+        "support": 26.0
+      },
+      "defecto_3": {
+        "precision": 0.9170068027210885,
+        "recall": 0.9426573426573427,
+        "f1-score": 0.9296551724137931,
+        "support": 715.0
+      },
+      "defecto_4": {
+        "precision": 0.9553571428571429,
+        "recall": 0.9385964912280702,
+        "f1-score": 0.9469026548672567,
+        "support": 114.0
+      },
+      "micro avg": {
+        "precision": 0.9259634888438134,
+        "recall": 0.9306829765545361,
+        "f1-score": 0.9283172343670564,
+        "support": 981.0
+      },
+      "macro avg": {
+        "precision": 0.9229922797914264,
+        "recall": 0.900105888263783,
+        "f1-score": 0.9108034413712763,
+        "support": 981.0
+      },
+      "weighted avg": {
+        "precision": 0.9268353165014575,
+        "recall": 0.9306829765545361,
+        "f1-score": 0.9282707589490883,
+        "support": 981.0
+      },
+      "samples avg": {
+        "precision": 0.486908077994429,
+        "recall": 0.48579387186629525,
+        "f1-score": 0.484493964716806,
+        "support": 981.0
+      }
+    },
+    "acc_binaria_defecto": 0.958217270194986
+  },
+  "segmentacion": {
+    "dice_kaggle": 0.9428892240013932,
+    "por_clase": {
+      "defecto_1": {
+        "dice_kaggle": 0.9692783411483111,
+        "dice_en_positivas": 0.5861477965176085,
+        "iou_global": 0.4341645919183361,
+        "imagenes_positivas": 126
+      },
+      "defecto_2": {
+        "dice_kaggle": 0.9926177972079222,
+        "dice_en_positivas": 0.6441902303161743,
+        "iou_global": 0.5233111696895778,
+        "imagenes_positivas": 26
+      },
+      "defecto_3": {
+        "dice_kaggle": 0.8319060995751135,
+        "dice_en_positivas": 0.6633167115207396,
+        "iou_global": 0.47794277998943147,
+        "imagenes_positivas": 715
+      },
+      "defecto_4": {
+        "dice_kaggle": 0.9777546580742256,
+        "dice_en_positivas": 0.6935930810810086,
+        "iou_global": 0.5428302036943206,
+        "imagenes_positivas": 114
+      }
+    }
+  },
+  "errores_por_tipo": {
+    "falso_negativo|defecto_1": 16,
+    "falso_negativo|defecto_2": 4,
+    "falso_negativo|defecto_3": 41,
+    "falso_negativo|defecto_4": 7,
+    "falso_positivo|defecto_1": 3,
+    "falso_positivo|defecto_2": 4,
+    "falso_positivo|defecto_3": 61,
+    "falso_positivo|defecto_4": 5,
+    "mala_localizacion|defecto_1": 2,
+    "mala_localizacion|defecto_2": 1,
+    "mala_localizacion|defecto_3": 38,
+    "mala_localizacion|defecto_4": 3
+  }
+}

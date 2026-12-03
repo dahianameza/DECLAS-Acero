@@ -1,0 +1,12 @@
+{
+  "cuadros": 595,
+  "fps_medio": 8.0,
+  "ms_cuadro_media": 124.5,
+  "ms_cuadro_p95": 173.7,
+  "ms_modelo_media": 103.4,
+  "modelo": "C:\\Users\\dahia\\OneDrive\\Documents\\Proyectos_Universitarios\\deteccion-defectos-acero\\runs\\segment\\e1_yolo26n_seg\\weights\\best_openvino_model",
+  "fuente": "banda",
+  "retina_masks": false,
+  "procesador": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "sistema": "Windows-10-10.0.26200-SP0"
+}
