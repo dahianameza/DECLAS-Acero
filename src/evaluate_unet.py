@@ -28,7 +28,7 @@ import torch
 from sklearn.metrics import classification_report, f1_score
 
 from config import CLASS_NAMES, FIG_DIR, NUM_CLASSES, RAW_DIR, RESULTS_DIR, SEED, SPLIT_CSV
-from evaluate_unet import plot_confusions, tune_thresholds
+from evaluate_yolo import plot_confusions, tune_thresholds
 from unet import build_model, read_gray, to_tensor
 from utils import build_masks, group_annotations, load_annotations, overlay_masks, set_seed
 
